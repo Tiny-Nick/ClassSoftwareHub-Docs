@@ -1,0 +1,13 @@
+{
+  "title": "固态硬盘扫描坏道的检测意义以及修复方法",
+  "author": "投稿：MIRU // 原文作者：白鸟",
+  "contact": "MIRU_LAB@FOXMAIL.COM",
+  "summary": "介绍 SSD 逻辑区块扫描、掉速检测、SMART 分析及冷数据处理方法。",
+  "tags": [
+    "存储硬件"
+  ],
+  "type": "markdown",
+  "file": "article.md",
+  "date": "2026-12-25",
+  "order": 70
+}
